@@ -8,4 +8,6 @@ Next releases
 > [Project](https://github.com/awslabs/aws-dataall/projects/10)
 > code modularization for backend
 
+Issues added to the Q3 [Project](https://github.com/awslabs/aws-dataall/projects/11) are considered for implementation after v2.0.0
+
 
